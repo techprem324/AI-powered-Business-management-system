@@ -8,7 +8,7 @@ Velaire is a centralised retail operations platform that connects point-of-sale 
 
 ## Table of Contents
 
-- [Overviiew](#overview)
+- [Overview](#overview)
 - [Key Features](#key-features)
 - [Repository Structure](#repository-structure)
 - [Technology Stack](#technology-stack)
