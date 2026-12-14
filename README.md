@@ -28,10 +28,6 @@ CartIQ is a full-stack retail operations system that connects billing, inventory
 
 ![CartIQ dashboard](docs/screenshots/dashboard-live.png)
 
-### Billing / POS
-
-![CartIQ billing workspace](docs/screenshots/billing.png)
-
 ### Inventory Management
 
 ![CartIQ inventory workspace](docs/screenshots/inventory.png)
