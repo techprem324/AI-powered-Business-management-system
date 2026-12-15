@@ -1,6 +1,6 @@
 # CartIQ
 
-**AI-Driven Retail ERP, POS, Inventory & Profit Intelligence**
+**AI-Driven Retail ERP, POS, Inventory & Profit Intelligencee**
 
 CartIQ is a full-stack retail operations system that connects billing, inventory, invoicing, suppliers, dashboards, and machine-learning profit intelligence in one local application.
 
