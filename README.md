@@ -64,8 +64,8 @@ CartIQ/
 # First-time setup only (installs dependencies and prepares the local database)
 .\scripts\setup.ps1
 
-# Start/reopen CartIQ from any VS Code terminal
-powershell -NoProfile -ExecutionPolicy Bypass -File "D:\AI Business project\CartIQ\scripts\start.ps1"
+# Start/reopen CartIQ from the project root
+powershell -NoProfile -ExecutionPolicy Bypass -File ".\scripts\start.ps1"
 ```
 
 The start command waits until the backend health endpoint and the frontend API proxy are ready before opening the website. If either server fails, check its PowerShell window for the startup error.

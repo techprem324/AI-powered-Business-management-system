@@ -10,7 +10,7 @@ Every sale recorded at the billing screen updates inventory in real time, refres
 ```powershell
 # First-time setup only; start command can then be run from any VS Code terminal.
 .\scripts\setup.ps1
-powershell -NoProfile -ExecutionPolicy Bypass -File "D:\AI Business project\CartIQ\scripts\start.ps1"
+powershell -NoProfile -ExecutionPolicy Bypass -File ".\scripts\start.ps1"
 ```
 ```bash
 # macOS / Linux
