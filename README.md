@@ -52,7 +52,7 @@ CartIQ/
 │   │   └── api/          Frontend API client
 │   └── package.json
 ├── scripts/              Windows and Unix setup/start helpers
-├── docs/                 API, architecture, ML methodology, viva guide
+├── docs/                 API, architecture, ML methodology
 └── README_SETUP.md       Original setup-focused README preserved unchanged
 ```
 
@@ -120,7 +120,6 @@ Random Forest beats the naive last-month baseline on the 12-month walk-forward b
 - [API documentation](docs/API.md)
 - [ML methodology](docs/ML_METHODOLOGY.md)
 - [Project plan](PLAN.md)
-- [Viva guide](docs/VIVA_GUIDE.md)
 
 ## Sharing on Another Local Machine
 

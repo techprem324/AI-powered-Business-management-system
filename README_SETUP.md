@@ -60,4 +60,4 @@ npm run dev
 | Random Forest | $4,666.51 | $3,705.08 |
 | Gradient Boosting | $5,347.82 | $4,288.85 |
 
-See `PLAN.md`, `docs/API.md`, `docs/ML_METHODOLOGY.md`, and `docs/VIVA_GUIDE.md` for full architecture, API contracts, and viva preparation.
+See `PLAN.md`, `docs/API.md`, and `docs/ML_METHODOLOGY.md` for the project plan, API contracts, and ML methodology.
